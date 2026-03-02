@@ -1,4 +1,4 @@
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=fabianfalon&show_icons=true&text_color=718096&hide_title=false&hide_rank=true"/>
+<!-- <img align="right" src="https://github-readme-stats.vercel.app/api?username=fabianfalon&show_icons=true&text_color=718096&hide_title=false&hide_rank=true"/> -->
 
 ### Hi there! I'm Fabián Falón 
 - Currently, I'm focused on building projects that implement **Domain-Driven Design (DDD)** using **Python** and **FastAPI**.
