@@ -9,6 +9,7 @@
 
 #### Featured Projects
 
+- [**testproctor**](https://github.com/testproctor/testproctor): CLI that checks a coding agent didn't weaken the tests to make them pass.
 - [**jirafa**](https://github.com/fabianfalon/jirafa): A terminal AI assistant that answers natural-language questions about your Jira tickets. Read-only, built with PydanticAI.
 - [**factory**](https://github.com/fabianfalon/factory): A personal software factory for working with AI agents such as Claude Code and Grok Build, so they follow project conventions and deliver checked work.
 - [**fastapi-ddd-template**](https://github.com/fabianfalon/fastapi-ddd-template): A Python and FastAPI app template that uses Domain-Driven Design.
